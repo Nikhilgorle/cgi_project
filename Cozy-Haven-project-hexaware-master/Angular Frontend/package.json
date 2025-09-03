@@ -1,0 +1,12 @@
+{
+  "name": "cozyhaven-frontend",
+  "version": "1.0.0",
+  "description": "Cozyhaven Frontend",
+  "main": "index.js",
+  "scripts": {
+    "start": "http-server src -p 4200"
+  },
+  "dependencies": {
+    "http-server": "^14.1.1"
+  }
+}
